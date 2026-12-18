@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "557357789980",
+    "firebase_url": "https://water-purifier-iot-a1e75-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "water-purifier-iot-a1e75",
+    "storage_bucket": "water-purifier-iot-a1e75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557357789980:android:ce073b37a4ee17235840d9",
+        "android_client_info": {
+          "package_name": "com.example.water_purifier_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7FSzDPRDAEfuMfEGNxaamRM6ivRAJfZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
